@@ -1,0 +1,1 @@
+EE FORGE · [Repository](https://github.com/supercioni/ee-forge) · [Releases](https://github.com/supercioni/ee-forge/releases/latest) · [Issues](https://github.com/supercioni/ee-forge/issues) · GPL-3.0-only · EmptyEpsilon is a separate project by Daid and contributors.
